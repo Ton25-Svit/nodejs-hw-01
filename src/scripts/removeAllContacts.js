@@ -1,3 +1,8 @@
-export const removeAllContacts = async () => {};
+import { writeContacts } from "../utils/writeContacts.js";
+
+export const removeAllContacts = async () => {
+  await writeContacts([]);
+  console.log("All contacts deleted");
+};
 
 removeAllContacts();
